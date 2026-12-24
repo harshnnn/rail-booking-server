@@ -10,3 +10,4 @@ create table train_mst (
     total_buggy int,
     running_days varchar(20) not null
 )
+

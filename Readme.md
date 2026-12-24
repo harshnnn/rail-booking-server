@@ -242,9 +242,22 @@ server:
 | **Phase 4** | CI pipeline, containerization (`Dockerfile`), metrics & load-test benchmarks | Planned |
 
 ---
+## API
 
+1.  /trains
+        -request (fromstation, tostation, traveldate, quota, class)
+        -response (list of train, per train (name, number, timings(per timing(arrival time, departure time))))
+2.  /trains/trainno/seats
+        -request (train no, date, class)
+        -response (train no, date, per class seats)
+3.  /AddPassenger
+        -request (list of passenger, boarding station, train name, train no, from station, to station, class, quota, travel date, distance, payment method)
+        -response (fare cost, list of passenger, boarding station, train name, train no, from station, to station, class, quota, travel date, distance, payment method, availibility(RAC, Waiting, Available Queue))
+4.  /
+---
 <div align="center">
 
 Maintained by **Harsh Ranjan Pathak** ([@harshnnn](https://github.com/harshnnn)) · [Repository](https://github.com/harshnnn/rail-booking)
 
 </div>
+
